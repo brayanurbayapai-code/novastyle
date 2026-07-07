@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inicia sesión en tu cuenta de NovaStyle para continuar con tus compras.">
+  <title>NovaStyle | Iniciar sesión</title>
+  <link rel="icon" href="../img/logo.png" type="image/png">
+  <link href="../vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="../vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="topbar"><div class="container d-flex justify-content-center justify-content-md-between"><span><i class="bi bi-truck me-2"></i>Envío gratis desde S/ 199</span><span class="d-none d-md-inline"><i class="bi bi-shield-check me-2"></i>Compra segura y cambios fáciles</span></div></div>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html" aria-label="NovaStyle, página de inicio"><img src="../img/logo.png" alt="NovaStyle"><span>NovaStyle</span></a>
+      <div class="header-actions order-lg-3">
+        <div class="dropdown account-dropdown">
+          <button class="icon-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Abrir opciones de cuenta" data-account-toggle>
+            <i class="bi bi-person"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end account-menu">
+            <li class="account-menu-heading"><small>Cuenta NovaStyle</small><strong data-account-label>Bienvenido</strong></li>
+            <li data-guest-option><a class="dropdown-item" href="../pages/login.html"><i class="bi bi-box-arrow-in-right"></i> Iniciar sesión</a></li>
+            <li data-guest-option><a class="dropdown-item" href="../pages/registro.html"><i class="bi bi-person-plus"></i> Crear cuenta</a></li>
+            <li class="d-none" data-user-option><a class="dropdown-item" href="../pages/login.html"><i class="bi bi-person-circle"></i> Mi cuenta</a></li>
+            <li class="d-none" data-user-option><button class="dropdown-item text-danger" type="button" data-logout><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button></li>
+          </ul>
+        </div>
+        <button class="icon-btn" type="button" data-open-cart aria-label="Abrir carrito"><i class="bi bi-bag"></i><span class="cart-count" data-cart-count>0</span></button>
+        <button class="navbar-toggler icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-lg-4">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="caballero.html">Caballero</a></li>
+          <li class="nav-item"><a class="nav-link" href="dama.html">Dama</a></li>
+          <li class="nav-item"><a class="nav-link" href="ninos.html">Niños</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#promociones">Promociones</a></li>
+        </ul>
+        <form class="site-search ms-lg-auto" role="search">
+          <label class="visually-hidden" for="search-global">Buscar prendas</label>
+          <input id="search-global" type="search" placeholder="Buscar prendas..." autocomplete="off">
+          <button type="submit" aria-label="Buscar"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido" class="auth-main">
+  <section class="auth-section">
+    <div class="container">
+      <div class="auth-shell">
+        <div class="auth-visual">
+          <span class="eyebrow">Tu cuenta</span>
+          <h1>Vuelve a NovaStyle.</h1>
+          <p>Inicia sesión para confirmar pedidos y conservar una experiencia personalizada.</p>
+          <div class="auth-benefits"><span><i class="bi bi-bag-check"></i> Confirma tus pedidos</span><span><i class="bi bi-heart"></i> Conserva tus favoritos</span><span><i class="bi bi-clock-history"></i> Acceso rápido y sencillo</span></div>
+        </div>
+        <div class="auth-panel">
+          <div data-auth-form-panel>
+            <span class="auth-kicker">Bienvenido</span>
+            <h2>Iniciar sesión</h2>
+            <p class="auth-intro">Ingresa el correo y la contraseña que registraste.</p>
+            <div class="auth-message d-none" role="alert" data-auth-message></div>
+            <form data-login-form novalidate>
+              <div class="form-floating mb-3"><input class="form-control" id="loginEmail" name="email" type="email" placeholder="correo@ejemplo.com" required autocomplete="email"><label for="loginEmail">Correo electrónico</label></div>
+              <div class="form-floating mb-3"><input class="form-control" id="loginPassword" name="password" type="password" placeholder="Contraseña" required autocomplete="current-password"><label for="loginPassword">Contraseña</label></div>
+              <div class="d-flex justify-content-between align-items-center mb-4"><label class="form-check-label small"><input class="form-check-input me-2" type="checkbox" name="remember">Recordarme</label><a class="auth-link" href="#" data-forgot-password>¿Olvidaste tu contraseña?</a></div>
+              <button class="btn btn-brand w-100 py-3" type="submit">Ingresar a mi cuenta</button>
+            </form>
+            <p class="auth-switch">¿Todavía no tienes una cuenta? <a href="registro.html">Regístrate aquí</a></p>
+            <p class="storage-note"><i class="bi bi-server"></i> Los datos de la cuenta se procesan mediante Node.js y Express, y se guardan en el almacenamiento interno del servidor.</p>
+          </div>
+          <div class="auth-session-card d-none" data-auth-session-panel>
+            <div class="auth-avatar"><i class="bi bi-person-check"></i></div>
+            <span class="auth-kicker">Sesión activa</span>
+            <h2>Hola, <span data-session-name>usuario</span></h2>
+            <p>Ya iniciaste sesión con <strong data-session-email></strong>.</p>
+            <a class="btn btn-brand w-100 py-3 mb-2" href="carrito.html">Ir a mi carrito</a>
+            <button class="btn btn-outline-secondary w-100 py-3" type="button" data-logout>Cerrar sesión</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="contacto">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="footer-brand" href="../index.html"><img src="../img/logo.png" alt=""><span>NovaStyle</span></a>
+        <p class="footer-copy">Moda moderna, cómoda y accesible para cada estilo. Proyecto web académico con experiencia de compra interactiva.</p>
+        <div class="social-links"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a></div>
+      </div>
+      <div class="col-6 col-lg-2"><h2>Comprar</h2><a href="caballero.html">Caballero</a><a href="dama.html">Dama</a><a href="ninos.html">Niños</a><a href="../index.html#promociones">Promociones</a></div>
+      <div class="col-6 col-lg-2"><h2>Mi cuenta</h2><a href="login.html">Iniciar sesión</a><a href="registro.html">Crear cuenta</a><a href="carrito.html">Ver carrito</a><a href="libro-reclamaciones.html">Libro de Reclamaciones</a></div>
+      <div class="col-lg-4"><h2>Recibe novedades</h2><p>Promociones y lanzamientos directamente en tu correo.</p><form class="newsletter-form"><input type="email" required placeholder="correo@ejemplo.com" aria-label="Correo electrónico"><button class="btn btn-light" type="submit">Suscribirme</button></form><div class="payment-icons mt-3"><i class="bi bi-credit-card-2-front"></i><i class="bi bi-wallet2"></i><i class="bi bi-bank"></i></div></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span data-current-year></span> NovaStyle. Todos los derechos reservados.</span><span>Diseñado para Proyecto Final de Programación Web</span></div></div>
+</footer>
+<a class="whatsapp-float" href="#contacto" aria-label="Contactar a NovaStyle"><i class="bi bi-whatsapp"></i><span>¿Necesitas ayuda?</span></a>
+<script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="../js/javascript.js"></script>
+</body>
+</html>

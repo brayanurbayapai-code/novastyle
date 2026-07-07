@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Revisa los productos agregados al carrito de NovaStyle y finaliza tu pedido.">
+  <title>NovaStyle | Carrito de compras</title>
+  <link rel="icon" href="../img/logo.png" type="image/png">
+  <link href="../vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="../vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="topbar"><div class="container d-flex justify-content-center justify-content-md-between"><span><i class="bi bi-truck me-2"></i>Envío gratis desde S/ 199</span><span class="d-none d-md-inline"><i class="bi bi-shield-check me-2"></i>Compra segura y cambios fáciles</span></div></div>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html" aria-label="NovaStyle, página de inicio"><img src="../img/logo.png" alt="NovaStyle"><span>NovaStyle</span></a>
+      <div class="header-actions order-lg-3">
+        <div class="dropdown account-dropdown">
+          <button class="icon-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Abrir opciones de cuenta" data-account-toggle>
+            <i class="bi bi-person"></i>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end account-menu">
+            <li class="account-menu-heading"><small>Cuenta NovaStyle</small><strong data-account-label>Bienvenido</strong></li>
+            <li data-guest-option><a class="dropdown-item" href="../pages/login.html"><i class="bi bi-box-arrow-in-right"></i> Iniciar sesión</a></li>
+            <li data-guest-option><a class="dropdown-item" href="../pages/registro.html"><i class="bi bi-person-plus"></i> Crear cuenta</a></li>
+            <li class="d-none" data-user-option><a class="dropdown-item" href="../pages/login.html"><i class="bi bi-person-circle"></i> Mi cuenta</a></li>
+            <li class="d-none" data-user-option><button class="dropdown-item text-danger" type="button" data-logout><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button></li>
+          </ul>
+        </div>
+        <button class="icon-btn" type="button" data-open-cart aria-label="Abrir carrito"><i class="bi bi-bag"></i><span class="cart-count" data-cart-count>0</span></button>
+        <button class="navbar-toggler icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-lg-4">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="caballero.html">Caballero</a></li>
+          <li class="nav-item"><a class="nav-link" href="dama.html">Dama</a></li>
+          <li class="nav-item"><a class="nav-link" href="ninos.html">Niños</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#promociones">Promociones</a></li>
+        </ul>
+        <form class="site-search ms-lg-auto" role="search">
+          <label class="visually-hidden" for="search-global">Buscar prendas</label>
+          <input id="search-global" type="search" placeholder="Buscar prendas..." autocomplete="off">
+          <button type="submit" aria-label="Buscar"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido">
+  <section class="inner-hero">
+    <div class="container">
+      <nav aria-label="Migas de pan"><ol class="breadcrumb mb-3"><li class="breadcrumb-item"><a href="../index.html">Inicio</a></li><li class="breadcrumb-item active" aria-current="page">Carrito</li></ol></nav>
+      <span class="eyebrow dark">Tu selección</span>
+      <h1>Carrito de compras</h1>
+      <p>Revisa las cantidades, elimina productos o continúa comprando antes de confirmar tu pedido.</p>
+    </div>
+  </section>
+  <section class="cart-page-section">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-8">
+          <div class="cart-page-card">
+            <div class="cart-page-header"><h2>Productos</h2><span data-cart-page-count>0 productos</span></div>
+            <div data-cart-page-items></div>
+          </div>
+          <a class="continue-shopping" href="../index.html#destacados"><i class="bi bi-arrow-left"></i> Continuar comprando</a>
+        </div>
+        <div class="col-lg-4">
+          <aside class="order-summary">
+            <h2>Resumen del pedido</h2>
+            <div class="summary-line"><span>Subtotal</span><strong data-cart-page-subtotal>S/ 0.00</strong></div>
+            <div class="summary-line"><span>Envío</span><strong data-cart-page-shipping>Gratis</strong></div>
+            <div class="summary-total"><span>Total</span><strong data-cart-page-total>S/ 0.00</strong></div>
+            <button class="btn btn-brand w-100 py-3" type="button" data-place-order>Confirmar pedido</button>
+            <p class="secure-note"><i class="bi bi-shield-lock"></i> Compra protegida. Para confirmar debes iniciar sesión.</p>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="contacto">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="footer-brand" href="../index.html"><img src="../img/logo.png" alt=""><span>NovaStyle</span></a>
+        <p class="footer-copy">Moda moderna, cómoda y accesible para cada estilo. Proyecto web académico con experiencia de compra interactiva.</p>
+        <div class="social-links"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="TikTok"><i class="bi bi-tiktok"></i></a></div>
+      </div>
+      <div class="col-6 col-lg-2"><h2>Comprar</h2><a href="caballero.html">Caballero</a><a href="dama.html">Dama</a><a href="ninos.html">Niños</a><a href="../index.html#promociones">Promociones</a></div>
+      <div class="col-6 col-lg-2"><h2>Mi cuenta</h2><a href="login.html">Iniciar sesión</a><a href="registro.html">Crear cuenta</a><a href="carrito.html">Ver carrito</a><a href="libro-reclamaciones.html">Libro de Reclamaciones</a></div>
+      <div class="col-lg-4"><h2>Recibe novedades</h2><p>Promociones y lanzamientos directamente en tu correo.</p><form class="newsletter-form"><input type="email" required placeholder="correo@ejemplo.com" aria-label="Correo electrónico"><button class="btn btn-light" type="submit">Suscribirme</button></form><div class="payment-icons mt-3"><i class="bi bi-credit-card-2-front"></i><i class="bi bi-wallet2"></i><i class="bi bi-bank"></i></div></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span data-current-year></span> NovaStyle. Todos los derechos reservados.</span><span>Diseñado para Proyecto Final de Programación Web</span></div></div>
+</footer>
+<a class="whatsapp-float" href="#contacto" aria-label="Contactar a NovaStyle"><i class="bi bi-whatsapp"></i><span>¿Necesitas ayuda?</span></a>
+<script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="../js/javascript.js"></script>
+</body>
+</html>

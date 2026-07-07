@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Libro de Reclamaciones virtual de NovaStyle.">
+  <title>NovaStyle | Libro de Reclamaciones</title>
+  <link rel="icon" href="../img/logo.png" type="image/png">
+  <link href="../vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="../vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="topbar"><div class="container d-flex justify-content-center justify-content-md-between"><span><i class="bi bi-truck me-2"></i>Envío gratis desde S/ 199</span><span class="d-none d-md-inline"><i class="bi bi-shield-check me-2"></i>Compra segura y cambios fáciles</span></div></div>
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand" href="../index.html" aria-label="NovaStyle, página de inicio"><img src="../img/logo.png" alt="NovaStyle"><span>NovaStyle</span></a>
+      <div class="header-actions order-lg-3">
+        <div class="dropdown account-dropdown">
+          <button class="icon-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Abrir opciones de cuenta" data-account-toggle><i class="bi bi-person"></i></button>
+          <ul class="dropdown-menu dropdown-menu-end account-menu">
+            <li class="account-menu-heading"><small>Cuenta NovaStyle</small><strong data-account-label>Bienvenido</strong></li>
+            <li data-guest-option><a class="dropdown-item" href="login.html"><i class="bi bi-box-arrow-in-right"></i> Iniciar sesión</a></li>
+            <li data-guest-option><a class="dropdown-item" href="registro.html"><i class="bi bi-person-plus"></i> Crear cuenta</a></li>
+            <li class="d-none" data-user-option><a class="dropdown-item" href="login.html"><i class="bi bi-person-circle"></i> Mi cuenta</a></li>
+            <li class="d-none" data-user-option><button class="dropdown-item text-danger" type="button" data-logout><i class="bi bi-box-arrow-right"></i> Cerrar sesión</button></li>
+          </ul>
+        </div>
+        <button class="icon-btn" type="button" data-open-cart aria-label="Abrir carrito"><i class="bi bi-bag"></i><span class="cart-count" data-cart-count>0</span></button>
+        <button class="navbar-toggler icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
+      </div>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-lg-4">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="caballero.html">Caballero</a></li>
+          <li class="nav-item"><a class="nav-link" href="dama.html">Dama</a></li>
+          <li class="nav-item"><a class="nav-link" href="ninos.html">Niños</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#promociones">Promociones</a></li>
+        </ul>
+        <form class="site-search ms-lg-auto" role="search"><label class="visually-hidden" for="search-global">Buscar prendas</label><input id="search-global" type="search" placeholder="Buscar prendas..." autocomplete="off"><button type="submit" aria-label="Buscar"><i class="bi bi-search"></i></button></form>
+      </div>
+    </div>
+  </nav>
+</header>
+<main id="contenido">
+  <section class="complaint-hero">
+    <div class="container">
+      <span class="eyebrow">Atención al cliente</span>
+      <h1>Libro de Reclamaciones</h1>
+      <p>Registra un reclamo o una queja relacionada con la experiencia de compra en NovaStyle. Al enviar el formulario recibirás un código de seguimiento generado por el servidor.</p>
+    </div>
+  </section>
+  <section class="complaint-section">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-8">
+          <div class="complaint-card">
+            <div class="d-none" role="alert" data-complaint-message></div>
+            <form class="complaint-form" data-complaint-form novalidate>
+              <h2 class="mb-3"><span class="section-number">1</span>Identificación del consumidor</h2>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6"><div class="form-floating"><input class="form-control" id="claimName" name="name" type="text" placeholder="Nombres" required><label for="claimName">Nombres *</label></div></div>
+                <div class="col-md-6"><div class="form-floating"><input class="form-control" id="claimLastName" name="lastName" type="text" placeholder="Apellidos" required><label for="claimLastName">Apellidos *</label></div></div>
+                <div class="col-md-4"><div class="form-floating"><select class="form-select" id="documentType" name="documentType" required><option value="DNI">DNI</option><option value="CE">Carné de extranjería</option><option value="Pasaporte">Pasaporte</option></select><label for="documentType">Documento *</label></div></div>
+                <div class="col-md-8"><div class="form-floating"><input class="form-control" id="documentNumber" name="documentNumber" type="text" maxlength="15" placeholder="Número" required><label for="documentNumber">Número de documento *</label></div></div>
+                <div class="col-md-6"><div class="form-floating"><input class="form-control" id="claimEmail" name="email" type="email" placeholder="correo@ejemplo.com" required><label for="claimEmail">Correo electrónico *</label></div></div>
+                <div class="col-md-6"><div class="form-floating"><input class="form-control" id="claimPhone" name="phone" type="tel" placeholder="999999999"><label for="claimPhone">Celular</label></div></div>
+                <div class="col-12"><div class="form-floating"><input class="form-control" id="claimAddress" name="address" type="text" placeholder="Dirección"><label for="claimAddress">Dirección</label></div></div>
+              </div>
+
+              <h2 class="mb-3"><span class="section-number">2</span>Bien contratado</h2>
+              <div class="row g-3 mb-4">
+                <div class="col-md-6"><div class="form-floating"><select class="form-select" id="goodType" name="goodType"><option value="Producto">Producto</option><option value="Servicio">Servicio</option></select><label for="goodType">Tipo de bien</label></div></div>
+                <div class="col-md-6"><div class="form-floating"><input class="form-control" id="claimAmount" name="amount" type="number" min="0" step="0.01" placeholder="0.00"><label for="claimAmount">Monto reclamado (S/)</label></div></div>
+              </div>
+
+              <h2 class="mb-3"><span class="section-number">3</span>Detalle de la solicitud</h2>
+              <div class="row g-3">
+                <div class="col-12"><div class="form-floating"><select class="form-select" id="claimType" name="claimType" required><option value="" selected disabled>Seleccionar</option><option value="Reclamo">Reclamo: desacuerdo con el producto o servicio</option><option value="Queja">Queja: malestar por la atención recibida</option></select><label for="claimType">Tipo de solicitud *</label></div></div>
+                <div class="col-12"><div class="form-floating"><textarea class="form-control" id="claimDescription" name="description" placeholder="Describe lo ocurrido" required></textarea><label for="claimDescription">Detalle del reclamo o queja *</label></div></div>
+                <div class="col-12"><div class="form-floating"><textarea class="form-control" id="claimRequest" name="request" placeholder="Indica qué solución esperas" required></textarea><label for="claimRequest">Pedido del consumidor *</label></div></div>
+                <div class="col-12"><label class="form-check-label d-flex gap-2"><input class="form-check-input mt-1" type="checkbox" required><span>Declaro que la información ingresada es verdadera y autorizo su almacenamiento para atender esta solicitud.</span></label></div>
+                <div class="col-12"><button class="btn btn-brand px-4 py-3" type="submit"><i class="bi bi-send me-2"></i>Enviar solicitud</button></div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <aside class="col-lg-4 complaint-aside">
+          <div class="info-box mb-3"><i class="bi bi-info-circle fs-3"></i><h2 class="mt-3">Información importante</h2><p>Este módulo forma parte de un proyecto académico. Los registros se almacenan en el archivo interno <strong>data/db.json</strong> mediante el back-end Express.</p></div>
+          <div class="complaint-note"><strong>Reclamo:</strong> disconformidad relacionada con un producto o servicio.<br><strong>Queja:</strong> malestar respecto a la atención brindada.</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="contacto">
+  <div class="container py-5"><div class="row g-4">
+    <div class="col-lg-4"><a class="footer-brand" href="../index.html"><img src="../img/logo.png" alt=""><span>NovaStyle</span></a><p class="footer-copy">Moda moderna, cómoda y accesible para cada estilo. Proyecto web académico con back-end Express.</p></div>
+    <div class="col-6 col-lg-2"><h2>Comprar</h2><a href="caballero.html">Caballero</a><a href="dama.html">Dama</a><a href="ninos.html">Niños</a><a href="../index.html#promociones">Promociones</a></div>
+    <div class="col-6 col-lg-2"><h2>Ayuda</h2><a href="login.html">Iniciar sesión</a><a href="registro.html">Crear cuenta</a><a href="carrito.html">Ver carrito</a><a href="libro-reclamaciones.html">Libro de Reclamaciones</a></div>
+    <div class="col-lg-4"><h2>Recibe novedades</h2><p>Promociones y lanzamientos directamente en tu correo.</p><form class="newsletter-form"><input type="email" required placeholder="correo@ejemplo.com" aria-label="Correo electrónico"><button class="btn btn-light" type="submit">Suscribirme</button></form></div>
+  </div></div>
+  <div class="footer-bottom"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© <span data-current-year></span> NovaStyle.</span><span>Proyecto Final de Programación Web</span></div></div>
+</footer>
+<a class="whatsapp-float" href="#contacto" aria-label="Contactar a NovaStyle"><i class="bi bi-whatsapp"></i><span>¿Necesitas ayuda?</span></a>
+<script src="../vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="../js/javascript.js"></script>
+</body>
+</html>
